@@ -1,0 +1,193 @@
+Objetivo Principal (ODS 3)
+Garantizar una vida sana y promover el bienestar para todos en todas las edades, abordando la salud como un eje transversal inseparable de la erradicación de la pobreza y la protección del medio ambiente, mediante el acceso universal a servicios sanitarios, la prevención de enfermedades y la reducción de riesgos ambientales y viales.
+
+Idea Innovadora: Ecosistema Comunitario "Salud Verde 360"
+Una plataforma híbrida (aplicación móvil de bajo consumo de datos + módulos solares comunitarios) que vincula directamente la prevención sanitaria primaria con la reducción de la contaminación ambiental en zonas vulnerables:
+
+Monitoreo Ambiental y Preventivo: Sensores comunitarios de bajo costo miden la calidad del aire, agua y presencia de químicos peligrosos en tiempo real. Si se detecta un riesgo (ej. contaminación del agua o humo), la red envía alertas tempranas y protocolos preventivos a las familias y centros de salud locales para evitar enfermedades respiratorias o materno-infantiles.
+
+Telemedicina y Seguimiento Materno-Infantil: Basado en la iniciativa «Cada Mujer, Cada Niño», el sistema asigna un historial digital portátil (accesible incluso sin internet mediante códigos QR o tarjetas NFC) para el control prenatal, vacunación infantil y salud sexual/reproductiva, conectando a parteras o promotores locales con médicos especialistas a distancia.
+
+Incentivos de Bienestar y Sostenibilidad: Los ciudadanos ganan "puntos de salud" al asistir a controles preventivos, participar en jornadas de saneamiento ambiental o reportar puntos críticos de contaminación/accidentes viales. Estos puntos se canjean en farmacias locales o mercados por insumos básicos de higiene, filtros de agua o suplementos nutricionales, atacando simultáneamente la pobreza y las enfermedades prevenibles.
+
+Garantizar una vida sana y promover el bienestar para todos en todas las edades.
+
+============================================================
+MOTHERBABYS · LO QUE LA APP DEBE LLEVAR SÍ O SÍ (v4.2 FINAL)
+============================================================
+
+1. Nombre del APK / etiqueta visible: motherbabys.
+   Proyecto: motherbabys.aia (MIT App Inventor 2). Pantalla: Screen1
+   con un WebViewer que carga el archivo local motherbaby.html.
+
+2. ODS 3: salud y bienestar para todos en todas las edades.
+   Enfoque materno-infantil: control prenatal, prevención y
+   reducción de riesgos, con enfoque comunitario y sin internet.
+
+3. FUNCIONES QUE DEBEN CONSERVARSE (no se pueden quitar):
+   - Control prenatal: semana de gestación, presión arterial
+     sistólica/diastólica y frecuencia cardíaca materna.
+   - Síntomas de alerta: dolor de cabeza, visión borrosa,
+     hinchazón, sangrado y dolor epigástrico.
+   - Evaluación de riesgo con IA (normal / moderado / alto),
+     con recomendaciones y acciones inmediatas.
+   - Modo offline/online y aviso de "sin red".
+   - Escenarios de demostración: caso normal, riesgo moderado
+     y emergencia de preeclampsia.
+   - Historial local (localStorage): guardar, mostrar, contar
+     y limpiar evaluaciones.
+   - Recomendación por voz (SpeechSynthesis) con transcripción.
+   - SMS SBAR simulado: redactar, copiar y enviar.
+   - Mapa rural: centros de salud, filtros (más cercano, 24 h,
+     ambulancia), selección y trazado de ruta, llamada.
+   - Cambio de idioma ES/EN y navegación por pestañas con
+     accesibilidad (teclado, foco visible, lector de pantalla).
+
+   NUEVAS FUNCIONES v3.0 (pantalla de Inicio):
+   - Panel de resumen: semana, presión, frecuencia cardíaca y
+     último nivel de riesgo; barra de progreso gestacional.
+   - Calculadora de fecha probable de parto (FPP) desde la
+     última regla; actualiza automáticamente la semana.
+   - Calculadora de IMC con peso y altura, con clasificación.
+   - Registro de peso con gráfico e historial local.
+   - Checklist prenatal de 5 tareas con progreso guardado.
+   - Exportar historial (evaluaciones, pesos y checklist) a JSON.
+   - Tema claro/oscuro con preferencia guardada.
+   - Accesos rápidos a triaje, mapa, SMS y nuevo control.
+
+   NUEVAS FUNCIONES v3.1 (componentes funcionales, no estáticos):
+   - Centros reales de Huánuco (direcciones y teléfonos verificados):
+     1) Hospital Regional Hermilio Valdizán Medrano
+        Jr. Hermilio Valdizán N° 950, Huánuco · (062) 512400 ·
+        Emergencia 999 954 310 · Obstetricia/UCI 24 h.
+     2) Hospital Materno Infantil Carlos Showing Ferrari
+        Av. Micaela Bastidas S/N, Amarilis · (062) 513750 ·
+        Emergencia (062) 513790 · Partos y neonatología.
+     3) Hospital II Huánuco (EsSalud)
+        Jr. José Olaya S/N (Cdra. 2), Amarilis · (062) 518526 ·
+        962 818 299 · Emergencia 24/7 y teletriaje.
+   - Buscador de hospitales por nombre/distrito/servicio.
+   - Vista Mapa/Lista conmutables; tarjetas con "Ver ficha",
+     "Llamar", "Cómo llegar" (Google Maps) y "Copiar dirección".
+   - Botón de emergencia SAMU 106 y llamada a la central real.
+   - SMS SBAR con hospital, dirección y GPS reales de Huánuco
+     (9.9305° S, 76.2422° W).
+   - Control: guardar registro rápido, graficar tendencia de
+     presión y programar próxima cita con recordatorio.
+   - Triaje: puntaje de riesgo 0-100, comparación con la
+     evaluación anterior, copiar resultado y línea de tiempo.
+   - Inicio: agenda del próximo control conectada con Control.
+
+   NUEVAS FUNCIONES v3.2 (siguiente nivel):
+   - Perfil de salud editable: nombre, ficha, edad, tipo de sangre,
+     alergias y contacto de emergencia; se guarda localmente y se
+     usa en la ficha, el saludo y el informe SBAR.
+   - Centro de alertas inteligentes: presión elevada, último riesgo
+     alto, cita próxima/vencida y checklist pendiente, con botón
+     de acción y badge en la pestaña Inicio.
+   - Geolocalización real (GPS) y distancias calculadas con
+     Haversine a los tres hospitales; fallback al centro de
+     Huánuco (9.9305° S, 76.2422° W) si se niega el permiso.
+   - Compartir informe SBAR por WhatsApp (wa.me).
+   - Ficha imprimible (window.print) con estilos de impresión.
+   - Control de tamaño de texto A+ / A-, guardado localmente.
+
+   CORRECCIONES v3.3 (diseño y posiciones):
+   - Se agregaron las clases CSS que faltaban en el Tailwind
+     embebido (grid-cols-4, bg-rose-600, bg-cyan-700), por lo
+     que la barra de navegación ya no se apila ni deja huecos.
+   - Dock inferior en flujo normal: no tapa los campos ni el
+     botón de evaluación; una sola fila de 4 pestañas abajo.
+   - Se eliminaron los triángulos cyan del encabezado clínico
+     (borde curvo + borde inferior) y el solape de la primera
+     tarjeta (-mt-3).
+   - Cero contornos redondeados: todo rectangular con clases
+     normales y bordes de 1 px. Sin franjas gruesas de color.
+
+   GPS DENTRO DE LA APK (v3.4):
+   - Permiso de ubicación habilitado en el proyecto App Inventor:
+     useslocation=True en project.properties y propiedades
+     PromptforPermission=True y UsesLocation=True en WebViewer.
+   - Módulo "Mi ubicación real" en Inicio: coordenadas, precisión
+     y hospital más cercano con distancia y tiempo calculados.
+   - Botón GPS también en Centros; badge GPS en la barra de estado.
+   - El marcador del paciente se mueve en el mapa según su lat/lon.
+   - Si el usuario no da permiso, se usa Huánuco como referencia
+     (9.9305° S, 76.2422° W) y la app sigue funcionando.
+
+   CORRECCIONES v3.5:
+   - Logo completo "MOTHER BABYS" visible en la cabecera, sobre
+     placa blanca y con altura legible (antes era un emblema
+     oscuro casi invisible).
+   - "Cómo llegar" abre Google Maps con direcciones reales:
+     https://www.google.com/maps/dir/?api=1&destination=lat,lon
+     El enlace se actualiza según el hospital seleccionado.
+   - Mayor visibilidad de los botones y del módulo GPS.
+
+4. DISEÑO v3.5 "PANEL CLÍNICO" (reemplaza por completo al anterior):
+   - Se elimina el estilo de "globos": cero pastillas/círculos
+     decorativos; todo son bloques rectangulares con franjas
+     laterales de color y esquinas de 5 a 9 px.
+   - Cabecera azul marino con franja multicolor: cian, azul,
+     violeta y fucsia. Fondo en azul muy claro.
+   - Tarjetas con borde de color, números grandes y etiquetas
+     en mayúsculas. Barra de navegación inferior segmentada
+     de 4 pestañas: Inicio, Control, Triaje IA y Centros.
+   - Colores semánticos: rojo = riesgo alto, ámbar = riesgo
+     moderado, verde/cian = riesgo bajo.
+   - Misma lógica JavaScript original: los IDs y funciones se
+     conservan; las nuevas funciones se agregan sin reemplazar
+     ninguna.
+
+5. ENTREGABLES:
+   - motherbabys.aia → importar en App Inventor 2 y generar APK.
+   - maternaai.html → vista previa/maqueta del diseño (idéntica
+     a la que lleva el APK dentro de assets).
+   - logo.png → logo "MOTHER BABYS" incluido en assets y en la
+     cabecera de la interfaz (versión reducida embebida).
+   - app_icon.png → icono cuadrado 512x512 con el logo, asignado
+     en la propiedad Icon de Screen1; la APK se instala con el
+     logo "MOTHER BABYS".
+   - jakarta.ttf y OFL.txt → fuente incluida, funciona sin internet.
+
+6. VERSIÓN FINAL v4.0 (para subir a App Inventor):
+   - versioncode=8, versionname=4.0.
+   - Orientación portrait fijada en Screen1.
+   - Permisos de ubicación confirmados (useslocation=True,
+     PromptforPermission=True, UsesLocation=True).
+   - Icono app_icon.png asignado; AppName motherbabys.
+   - Optimización: se quitaron archivos no usados del .aia
+     (logo.png, motherbaby.css y el duplicado maternaai.html),
+     reduciendo el tamaño del paquete en más de 2 MB.
+   - Ajuste final de tamaños de texto para mejor lectura.
+
+   ACTUALIZACIÓN v4.1:
+   - Traducción ES/EN completa: se amplió el diccionario a 167
+     términos y se traducen también los textos generados por JS
+     (alertas, checklist, triaje, centros, GPS, perfil, IMC, FPP,
+     botones y mensajes). El cambio de idioma ida y vuelta fue
+     verificado sin errores.
+   - Nombre final del proyecto y del archivo: motherbabys
+     (versioncode=10, versionname=4.2).
+
+   ACTUALIZACIÓN v4.2 (modo QR / Companion):
+   - Se corrigió el traductor inverso: al cargar en español ya
+     no se rompen palabras (antes aparecía "Resultadoado").
+   - Se tradujeron los textos que faltaban: skip link, cabecera
+     de triaje, modales SMS/llamada, escenarios demo, mapa y
+     estados del GPS. ES -> EN -> ES verificado sin errores.
+   - La voz tiene respaldo: si el WebViewer del Companion no
+     tiene motor TTS, muestra el texto y permite copiarlo en
+     vez de quedarse "cargando".
+   - NOTA: el QR de App Inventor abre el MIT AI2 Companion, que
+     es solo para pruebas y tiene limitaciones (voz y GPS pueden
+     no funcionar). La versión real se obtiene con
+     Build -> Android App (.apk) y se instala en el celular.
+
+7. SUBIDA A LA PLATAFORMA (App Inventor):
+   - Entrar a https://ai2.appinventor.mit.edu con cuenta Google.
+   - Projects → Import project (.aia) → elegir motherbabys.aia.
+   - Verificar Screen1: AppName motherbabys, Icono app_icon.png,
+     UsesLocation activo, orientación portrait.
+   - Build → Android App (.apk) o App (QR code) para probar.
+   - Instalar el APK en el celular y activar permiso de GPS.

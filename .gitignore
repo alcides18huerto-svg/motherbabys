@@ -1,0 +1,6 @@
+# Archivos temporales de Windows / editores
+Thumbs.db
+desktop.ini
+*.tmp
+*.log
+.vscode/

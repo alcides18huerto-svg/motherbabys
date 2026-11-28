@@ -1,0 +1,69 @@
+COMO FUNCIONA MOTHERBABYS (v4.2 FINAL)
+======================================
+
+Es una app materno-infantil del ODS 3. La APK se llama "motherbabys",
+tiene icono con el logo y funciona SIN INTERNET. Dentro lleva una
+pantalla (Screen1) con un WebViewer que abre motherbaby.html.
+Los datos se guardan solo en el celular (localStorage).
+Permiso de GPS activado; si no se da permiso, usa Huánuco como referencia.
+
+NAVEGACIÓN: 4 pestañas abajo (Inicio, Control, Triaje IA, Centros).
+
+1) INICIO
+- Saludo y resumen: semana, presión, frecuencia cardíaca y último riesgo.
+- Barra de progreso del embarazo y fecha probable de parto (FPP).
+- Módulo GPS: coordenadas reales, precisión y hospital más cercano.
+- Alertas automáticas: presión alta, riesgo alto, cita próxima y
+  checklist pendiente. Cada alerta lleva a su sección.
+- Accesos rápidos: evaluar riesgo, mapa, SMS y nuevo control.
+- Calculadoras: FPP desde la última regla (actualiza la semana) e IMC.
+- Registro de peso con gráfico y checklist prenatal con progreso.
+- Agenda del próximo control (conectada con la pestaña Control).
+- Herramientas: Mi perfil, Imprimir ficha, Texto A+/A-, Exportar
+  historial a JSON, tema claro/oscuro.
+
+2) CONTROL
+- Datos de consulta: semana (slider), presión sistólica/diastólica
+  y frecuencia cardíaca. Aviso visual si la presión está alta.
+- Síntomas de alerta: dolor de cabeza, visión borrosa, hinchazón,
+  sangrado y dolor epigástrico.
+- Guardar control rápido: registra signos vitales y genera la
+  tendencia de presión con gráfico de barras.
+- Próxima cita: se elige fecha y aparece el recordatorio en Inicio.
+- Historial local: ver, contar y limpiar evaluaciones guardadas.
+
+3) TRIAJE IA
+- Evalúa signos vitales y síntomas con protocolo OMS/ACOG y devuelve
+  riesgo ALTO, MEDIO o BAJO con hallazgos y acción inmediata.
+- Puntaje de riesgo 0-100 y comparación con la evaluación anterior.
+- Línea de tiempo con las últimas evaluaciones.
+- Recomendación por voz, copiar resultado y compartir por WhatsApp.
+- SMS de emergencia con formato SBAR, dirección del hospital y GPS
+  real de Huánuco (9.9305° S, 76.2422° W).
+- Botón de emergencia SAMU 106 y acceso al mapa de centros.
+
+4) CENTROS
+- Hospitales reales de Huánuco:
+  * Hospital Regional Hermilio Valdizán Medrano — Jr. Hermilio
+    Valdizán 950, Huánuco — (062) 512400.
+  * Hospital Materno Infantil Carlos Showing Ferrari — Av. Micaela
+    Bastidas, Amarilis — (062) 513750.
+  * Hospital II Huánuco (EsSalud) — Jr. José Olaya, Amarilis —
+    (062) 518526.
+- Buscador por nombre, distrito o servicio; filtros (más cercano,
+  urgencia 24/7, ambulancia) y vista Mapa/Lista.
+- GPS: calcula distancias reales y mueve tu marcador en el mapa.
+- Acciones: Llamar central, Emergencia 106, Cómo llegar (abre Google
+  Maps con la ruta), Copiar dirección y Ver ruta en el mapa.
+
+GENERAL
+- Modo offline/online, escenarios de prueba (normal, moderado,
+  preeclampsia) y cambio de idioma ES/EN completo (traduce también
+  alertas, botones, checklist, GPS, triaje y mensajes).
+- Accesibilidad: foco visible, teclado, lector de pantalla y tamaño
+  de texto ajustable.
+
+PARA GENERAR LA APK
+- Importar motherbabys.aia en https://ai2.appinventor.mit.edu
+  (Projects → Import project).
+- Build → Android App (.apk). Instalar y aceptar permiso de GPS.
